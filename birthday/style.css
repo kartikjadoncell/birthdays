@@ -1,0 +1,88 @@
+body {
+    background-color: #fce4ec; /* Soft Pink */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.container { text-align: center; }
+
+/* Gift Box Styling */
+.gift-box {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.gift-box:hover { transform: scale(1.1); }
+
+.box {
+    width: 150px;
+    height: 100px;
+    background-color: #ff4081;
+    position: absolute;
+    bottom: 0;
+    border-radius: 5px;
+}
+
+.lid {
+    width: 160px;
+    height: 40px;
+    background-color: #f50057;
+    position: absolute;
+    top: 10px;
+    left: -5px;
+    z-index: 2;
+    border-radius: 5px;
+    transition: transform 0.5s ease;
+}
+
+/* Ribbon */
+.box::after, .lid::after {
+    content: "";
+    position: absolute;
+    left: 70px;
+    width: 15px;
+    height: 100%;
+    background-color: #ffd700;
+}
+
+.instruction {
+    color: #ad1457;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Hidden Card */
+.hidden { display: none; }
+
+#birthday-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: popIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popIn {
+    0% { transform: scale(0); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.header { color: #f50057; }
+.reset-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #ff4081;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}

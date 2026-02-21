@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="gift-container" onclick="openGift()">
+            <div class="gift-box">
+                <div class="lid"></div>
+                <div class="box"></div>
+            </div>
+            <p class="instruction">Tap to open your gift! 🎁</p>
+        </div>
+
+        <div id="birthday-card" class="hidden">
+            <h1 class="header">Happy Birthday, [Name]! 🎂</h1>
+            <p class="message">Wishing you a day filled with love, laughter, and endless cake. You deserve the best!</p>
+            <button class="reset-btn" onclick="location.reload()">See it again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</body>
+</html>
